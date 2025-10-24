@@ -1,4 +1,4 @@
-# app06 — Mapas React Native (Expo)
+# Mapas React Native (Expo)
 
 Este repositório contém um projeto React Native criado com Expo para demonstrar mapas e marcadores. O objetivo deste README é explicar como instalar, executar e desenvolver localmente.
 
